@@ -1,0 +1,51 @@
+{
+  "name": "com.realitytoolkit.metahorizon",
+  "displayName": "RealityToolkit.MetaHorizon",
+  "description": "This Reality Toolkit package adds support for Meta Horizon based devices, such as Quest 3 and Quest 3S to the Reality Toolkit.",
+  "version": "1.0.0-pre.1",
+  "documentationUrl": "https://realitytoolkit.realitycollective.net/",
+  "changelogUrl": "https://github.com/realitycollective/com.realitytoolkit.metahorizon/releases",
+  "licensesUrl": "https://github.com/realitycollective/com.realitytoolkit.metahorizon/blob/main/LICENSE.md",
+  "keywords": [
+    "vr",
+    "ar",
+    "xr",
+    "mixed",
+    "reality",
+    "immersive",
+    "unity",
+    "meta",
+    "oculus",
+    "quest"
+  ],
+  "unity": "6000.5",
+  "homepage": "https://realitytoolkit.realitycollective.net/",
+  "bugs": {
+    "url": "https://github.com/realitycollective/com.realitytoolkit.metahorizon/issues"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/realitycollective/com.realitytoolkit.metahorizon.git"
+  },
+  "author": {
+    "name": "Reality Collective",
+    "url": "https://github.com/realitycollective",
+    "email": "info@realitycollective.net"
+  },
+  "publishConfig": {
+    "registry": "https://package.openupm.com"
+  },
+  "dependencies": {
+    "com.realitytoolkit.core": "1.0.0-pre.72",
+    "com.realitytoolkit.player": "1.0.5",
+    "com.unity.xr.openxr": "1.17.1",
+    "com.unity.xr.meta-openxr": "2.5.0"
+  },
+  "profiles": [
+    {
+      "displayName": "Default Assets",
+      "path": "Assets~/"
+    }
+  ]
+}

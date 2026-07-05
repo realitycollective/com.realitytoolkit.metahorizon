@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d420c170b42dfe0438e2aa2a829775ed, type: 3}
+  m_Name: RightMetaTouchController
+  m_EditorClassIdentifier: 
+  controllerType:
+    reference: 0f20f8f2-fdcd-451b-b9c9-2590ada8f598
+  handedness: 2
+  controllerPrefab: {fileID: 5755866970998503659, guid: 01b33316b0f0263408764159a56c4369, type: 3}
+  useCustomInteractions: 0
+  interactionMappingProfiles:
+  - {fileID: 11400000, guid: 2f96da1d78307bc49bce1efd682a690b, type: 2}
+  - {fileID: 11400000, guid: 602c098f98cc2944494275a30ffadcad, type: 2}
+  - {fileID: 11400000, guid: f7c502cd561211743a3bf883f1a976f3, type: 2}
+  - {fileID: 11400000, guid: 9bb963cdaad54484daa72b877d41f9e4, type: 2}
+  - {fileID: 11400000, guid: daf6ef9628198f84b825adcc6a60002c, type: 2}
+  - {fileID: 11400000, guid: df6025cf27f4da5409d7e98cda6ce6f2, type: 2}
+  - {fileID: 11400000, guid: a644001c9f63da84f8463f885ac37fad, type: 2}
+  - {fileID: 11400000, guid: 3bc373c274e7f104bb7e0ff3be56a7c4, type: 2}
+  - {fileID: 11400000, guid: 22eb11b7f6add7c4b807e9c78ea37782, type: 2}
+  - {fileID: 11400000, guid: 983473912a8260a40b8910f25657f632, type: 2}
+  overrideControllerInteractors: 0
+  controllerInteractors:
+  - {fileID: 3487613484555030544, guid: eb885e83bbe8cc24a87d61670583a82d, type: 3}
+  - {fileID: 2507312044101632756, guid: 54d78dc3333741c5b7f30fe3506096ba, type: 3}
+  - {fileID: 8432135464014371632, guid: c61f3eb595c636c438edf4452a4ef65e, type: 3}
+  lightThemeLeftControllerTexture: {fileID: 0}
+  lightThemeLeftControllerTextureScaled: {fileID: 0}
+  darkThemeLeftControllerTexture: {fileID: 0}
+  darkThemeLeftControllerTextureScaled: {fileID: 0}
+  lightThemeRightControllerTexture: {fileID: 0}
+  lightThemeRightControllerTextureScaled: {fileID: 0}
+  darkThemeRightControllerTexture: {fileID: 0}
+  darkThemeRightControllerTextureScaled: {fileID: 0}
